@@ -474,7 +474,7 @@ describe("Strapi SDK", () => {
       windowSpy.mockRestore();
     });
 
-    test("Set Token authenticates requests in non DOM env", async () => {
+    test("Uses the stored token and preserves custom headers in non DOM env", async () => {
       const windowSpy = jest.spyOn(window, "window", "get");
       // @ts-ignore
       windowSpy.mockImplementation(() => undefined);
@@ -495,10 +495,19 @@ describe("Strapi SDK", () => {
       strapi.setToken("XXX");
       const headers = await strapi.request<Record<string, string>>(
         "get",
-        "/users/me"
+        "/users/me",
+        {
+          headers: {
+            Authorization: "Bearer old-token",
+            "X-Custom-Header": "custom-value",
+          },
+        }
       );
 
-      expect(headers.Authorization).toBe("Bearer XXX");
+      expect(headers).toMatchObject({
+        Authorization: "Bearer XXX",
+        "X-Custom-Header": "custom-value",
+      });
 
       windowSpy.mockRestore();
     });
