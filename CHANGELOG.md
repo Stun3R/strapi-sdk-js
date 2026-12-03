@@ -1,5 +1,12 @@
 # Changelog
 
+## [3.1.1](https://github.com/Stun3R/strapi-sdk-js/compare/v3.1.0...v3.1.1) (2026-12-03)
+
+
+### Bug Fixes
+
+* **deps:** update Axios and qs security floors ([#278](https://github.com/Stun3R/strapi-sdk-js/issues/278)) ([b3d411e](https://github.com/Stun3R/strapi-sdk-js/commit/b3d411e8dc1cd4fb0885e5a9d1c717688af2dadb))
+
 ## [3.1.0](https://github.com/Stun3R/strapi-sdk-js/compare/v3.0.1...v3.1.0) (2026-06-02)
 
 
