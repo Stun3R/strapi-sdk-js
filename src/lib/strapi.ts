@@ -85,10 +85,8 @@ export class Strapi {
     this.axios.interceptors.request.use((config) => {
       const token = this.getToken();
       if (token) {
-        config.headers = {
-          ...config.headers,
-          Authorization: `Bearer ${token}`,
-        };
+        config.headers ??= {};
+        config.headers.Authorization = `Bearer ${token}`;
       }
 
       return config;
