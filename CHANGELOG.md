@@ -1,5 +1,12 @@
 
 
+## [2.4.1](https://github.com/Stun3R/strapi-sdk-js/compare/v2.4.0...v2.4.1) (2026-12-03)
+
+
+### Bug Fixes
+
+* **deps:** update Axios and qs security floors for v2 ([f20f8d4](https://github.com/Stun3R/strapi-sdk-js/commit/f20f8d4448bb8fe1c4bc5dafcbf4a47d9faad736))
+
 ## [2.4.0](https://github.com/Stun3R/strapi-sdk-js/compare/v2.3.5...v2.4.0) (2026-05-31)
 
 
